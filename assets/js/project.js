@@ -42,6 +42,16 @@ const projects = [
     isAnimated: false,
   },
   {
+    title: "Banana Magic",
+    cardImage: "assets/images/project-page/Banana Magic.png",
+    images: ["assets/images/project-page/Banana Magic.png"],
+    description: "A character illustration of a dancing banana lady in cowboy boots, surrounded by sparkles and floating banana friends.",
+    tagimg: "https://cdn.iconscout.com/icon/free/png-512/react-1-282599.png",
+    Previewlink: "",
+    Githublink: "",
+    isAnimated: false,
+  },
+  {
     title: "Bean Character Illustration",
     cardImage: "assets/images/project-page/Bean dude in space.png",
     images: ["assets/images/project-page/Bean dude in space.png"],
@@ -104,12 +114,52 @@ const projects = [
     isAnimated: false,
   },
   {
+    title: "I Am Dissolving Comic",
+    cardImage: "assets/images/project-page/I am dissolving - hot chocolate comic.png",
+    images: ["assets/images/project-page/I am dissolving - hot chocolate comic.png"],
+    description: "A single-panel comic of a marshmallow slowly sinking into a pink mug of hot chocolate.",
+    tagimg: "https://cdn.iconscout.com/icon/free/png-512/react-1-282599.png",
+    Previewlink: "",
+    Githublink: "",
+    isAnimated: false,
+  },
+  {
+    title: "I Crave Nutrients Comic",
+    cardImage: "assets/images/project-page/I crave nutrients - cat comic.png",
+    images: ["assets/images/project-page/I crave nutrients - cat comic.png"],
+    description: "A single-panel comic of a round orange cat with a very hungry stare.",
+    tagimg: "https://cdn.iconscout.com/icon/free/png-512/react-1-282599.png",
+    Previewlink: "",
+    Githublink: "",
+    isAnimated: false,
+  },
+  {
     title: "Illustration of Coffee Character Drinking Coffee",
     cardImage: "assets/images/project-page/Coffee-cannibalism.png",
     images: ["assets/images/project-page/Coffee-cannibalism.png"],
     description: "A cartoon illustration of two coffee cup characters. One of them is drinking coffee while the other watches in horror.",
     tagimg:
       "https://camo.githubusercontent.com/888e388801f947dec7c3d843942c277af25fe2b1aed1821542c4e711f210312a/68747470733a2f2f75706c6f61642e77696b696d656469612e6f72672f77696b6970656469612f636f6d6d6f6e732f7468756d622f632f63332f507974686f6e2d6c6f676f2d6e6f746578742e7376672f37363870782d507974686f6e2d6c6f676f2d6e6f746578742e7376672e706e67",
+    Previewlink: "",
+    Githublink: "",
+    isAnimated: false,
+  },
+  {
+    title: "In Order to Survive I Must Cocoon Myself Comic",
+    cardImage: "assets/images/project-page/In order to survive I must cocoon myself - bird comic.png",
+    images: ["assets/images/project-page/In order to survive I must cocoon myself - bird comic.png"],
+    description: "A single-panel comic of a grumpy bird bundled up in an oversized puffer jacket in the snow.",
+    tagimg: "https://cdn.iconscout.com/icon/free/png-512/react-1-282599.png",
+    Previewlink: "",
+    Githublink: "",
+    isAnimated: false,
+  },
+  {
+    title: "Lipstick Character Design",
+    cardImage: "assets/images/project-page/Lipstick character.png",
+    images: ["assets/images/project-page/Lipstick character.png"],
+    description: "A character design of a lipstick tube with big eyes and bright red lips.",
+    tagimg: "https://cdn.iconscout.com/icon/free/png-512/react-1-282599.png",
     Previewlink: "",
     Githublink: "",
     isAnimated: false,
@@ -154,6 +204,37 @@ const projects = [
     description: "A drawing of a frog made up of tiny marks instead of lines. The marks are the Greek symbol for the letter 'f.'",
     tagimg:
       "https://image.flaticon.com/icons/png/512/643/643350.png",
+    Previewlink: "",
+    Githublink: "",
+    isAnimated: false,
+  },
+  {
+    title: "The Chicken House",
+    cardImage: "assets/images/project-page/The Chicken House thumbnail.jpg",
+    images: ["assets/images/project-page/The Chicken House - live action narrated short.mp4"],
+    description: "A narrated live action short taking a look inside the chicken house, featuring the guinea fowl who live there.",
+    tagimg: "https://cdn.iconscout.com/icon/free/png-512/react-1-282599.png",
+    Previewlink: "",
+    Githublink: "",
+    isAnimated: false,
+  },
+  {
+    title: "The Pumpkin Donuts Are Gone Comic",
+    cardImage: "assets/images/project-page/The pumpkin donuts are gone - frog comic.png",
+    images: ["assets/images/project-page/The pumpkin donuts are gone - frog comic.png"],
+    description: "A single-panel comic of a frog who has just received some very bad news.",
+    tagimg: "https://cdn.iconscout.com/icon/free/png-512/react-1-282599.png",
+    Previewlink: "",
+    Githublink: "",
+    isAnimated: false,
+  },
+  {
+    title: "When Chickens Ruled the Earth",
+    cardImage: "assets/images/project-page/When Chickens Ruled the Earth thumbnail.jpg",
+    images: ["assets/images/project-page/When Chickens Ruled the Earth - live action short.mp4"],
+    description: "A live action short filmed from a chicken's-eye view, imagining a world where chickens rule the earth.",
+    youtubeLink: "https://www.youtube.com/watch?v=VSMMWaFyDmE",
+    tagimg: "https://cdn.iconscout.com/icon/free/png-512/react-1-282599.png",
     Previewlink: "",
     Githublink: "",
     isAnimated: false,
@@ -213,6 +294,17 @@ const projects = [
     description: "A stop motion animated short about two magnets dancing together.",
     tagimg:
       "https://cdn.iconscout.com/icon/free/png-512/react-1-282599.png",
+    Previewlink: "",
+    Githublink: "",
+    isAnimated: true,
+  },
+  {
+    title: "Peanut vs. Pancake",
+    cardImage: "assets/images/project-page/Peanut vs Pancake thumbnail.jpg",
+    images: ["assets/images/project-page/Peanut vs Pancake - 2D animated thesis short.mp4"],
+    description: "My 2D animated thesis short following a young bird with big dreams, starring her hero, the Golden Eagle.",
+    youtubeLink: "https://www.youtube.com/watch?v=rGl_MRuM16o",
+    tagimg: "https://cdn.iconscout.com/icon/free/png-512/react-1-282599.png",
     Previewlink: "",
     Githublink: "",
     isAnimated: true,
@@ -315,6 +407,18 @@ function openImageGallery(projectIndex) {
   const descriptionElement = document.getElementById('projectDescription');
   if (descriptionElement) {
     descriptionElement.textContent = currentProjectDescription;
+  }
+
+  // Show a link to the full-quality YouTube upload, if the project has one
+  const youtubeElement = document.getElementById('projectYoutubeLink');
+  if (youtubeElement) {
+    if (project.youtubeLink) {
+      youtubeElement.href = project.youtubeLink;
+      youtubeElement.style.display = 'inline-block';
+    } else {
+      youtubeElement.removeAttribute('href');
+      youtubeElement.style.display = 'none';
+    }
   }
 
   showImage(currentImageIndex);
