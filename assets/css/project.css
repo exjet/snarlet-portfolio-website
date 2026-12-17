@@ -1027,6 +1027,32 @@ SVG ANIMATIONS PROJECT PAGE
   line-height: 1.5;
 }
 
+.gallery-footer-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.gallery-youtube-link {
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  background-color: #c41e6a;
+  padding: 10px 20px;
+  border-radius: 20px;
+  text-decoration: none;
+  box-shadow: 0 4px 12px rgba(196, 30, 106, 0.4);
+}
+
+.gallery-youtube-link:hover,
+.gallery-youtube-link:focus {
+  color: #fff;
+  background-color: #a3185a;
+  text-decoration: none;
+}
+
 /* Responsive styles */
 @media screen and (max-width: 768px) {
   .gallery-wrapper {
